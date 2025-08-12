@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienvenido a VitaScan</title>
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+    <!-- Fondo tipo pasillo de hospital -->
+    <div class="hospital-hallway">
+        <div class="hallway-perspective">
+            <div class="hallway-floor"></div>
+            <div class="hallway-lights">
+                <div class="hallway-light"></div>
+                <div class="hallway-light"></div>
+                <div class="hallway-light"></div>
+            </div>
+        </div>
+    </div>
+    <main class="landing-main">
+        <div class="landing-icons">
+            <!-- Íconos médicos decorativos -->
+            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="15" fill="#fff"/><path d="M16 8v16M8 16h16" stroke="#2d8cf0" stroke-width="2.2" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="15" fill="#fff"/><path d="M10 16a6 6 0 0 1 12 0c0 3-6 8-6 8s-6-5-6-8z" stroke="#1a7f5a" stroke-width="2.2" fill="#e0ffe8"/></svg>
+            <svg viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="15" fill="#fff"/><rect x="10" y="10" width="12" height="12" rx="6" stroke="#2d8cf0" stroke-width="2.2" fill="#eaf6ff"/></svg>
+        </div>
+        <div class="landing-logo">
+            <!-- Ícono SVG moderno de salud/corazón -->
+            <svg viewBox="0 0 96 96" fill="none">
+                <circle cx="48" cy="48" r="46" fill="#e0ffe8"/>
+                <path d="M48 74s-18-13.5-26-22C14 44 14 32 26 28c8-2.5 14 3 16 7 2-4 8-9.5 16-7 12 4 12 16 4 24-8 8.5-26 22-26 22z" fill="#fff" stroke="#1a7f5a" stroke-width="2.5"/>
+                <path d="M38 48l6 8 10-16" stroke="#2d8cf0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+        <div class="landing-title">¡Bienvenido a VitaScan!</div>
+        <div class="landing-desc">
+            <span style="font-size:1.15em;font-weight:600;color:#1a7f5a;">Tu salud, nuestra prioridad.</span><br><br>
+            Descubre tu diagnóstico respiratorio en minutos.<br>
+            Responde unas preguntas y recibe orientación médica confiable, rápida y privada.<br>
+            <span style="color:#2d8cf0;font-weight:500;">¡Comienza ahora y cuida de ti!</span>
+        </div>
+        <button class="landing-btn" id="start-btn">Comenzar diagnóstico</button>
+    </main>
+
+    <!-- Burbujas decorativas distribuidas por la pantalla -->
+    <div class="floating-bubbles">
+        <div class="bubble bubble-1"></div>
+        <div class="bubble bubble-2"></div>
+        <div class="bubble bubble-3"></div>
+        <div class="bubble bubble-4"></div>
+        <div class="bubble bubble-5"></div>
+        <div class="bubble bubble-6"></div>
+        <div class="bubble bubble-7"></div>
+        <div class="bubble bubble-8"></div>
+        <div class="bubble bubble-9"></div>
+        <div class="bubble bubble-10"></div>
+    </div>
+    </main>
+
+    <!-- Doctor interactivo -->
+    <div class="doctor-container">
+        <div class="doctor-speech" id="doctor-speech">
+            ¡Hola! Soy el Dr. Cura todo. Estoy aquí para ayudarte con tu diagnóstico respiratorio. ¡Haz clic en mí para más información!
+        </div>
+        <div class="doctor-avatar" id="doctor-avatar"></div>
+    </div>
+
+    <script src="js/landing.js"></script>
+</body>
+</html>

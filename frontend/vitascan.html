@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VitaScan - Diagnóstico Interactivo</title>
+    <link rel="stylesheet" href="css/diagnostic.css">
+</head>
+<body>
+    <div class="diagnostic-container">
+        <!-- Chat container estilo messenger -->
+        <div class="chat-container" id="chat-container">
+            <!-- Barra de progreso -->
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+            
+            <!-- Header del chat -->
+            <div class="chat-header">
+                <div class="doctor-avatar-small"></div>
+                <div class="doctor-info">
+                    <h3>Dr. VitaScan</h3>
+                    <p>Asistente Virtual Médico</p>
+                </div>
+            </div>
+            
+            <!-- Área de mensajes -->
+            <div class="chat-messages" id="chat-messages">
+                <!-- Los mensajes se agregarán dinámicamente -->
+            </div>
+            
+            <!-- Indicador de escritura -->
+            <div class="typing-indicator" id="typing-indicator">
+                <div class="typing-dots">
+                    <div class="typing-dot"></div>
+                    <div class="typing-dot"></div>
+                    <div class="typing-dot"></div>
+                </div>
+            </div>
+            
+            <!-- Área de input -->
+            <div class="chat-input-area">
+                <div class="input-group">
+                    <input type="text" class="chat-input" id="chat-input" placeholder="Escribe tu respuesta..." />
+                    <button class="send-btn" id="send-btn">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/diagnostic.js"></script>
+</body>
+</html>
